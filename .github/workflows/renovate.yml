@@ -36,7 +36,7 @@ permissions:
 
 jobs:
   renovate:
-    uses: redjax/pipelinetemplates/.github/workflows/renovate.yml@abb38b43aa0e4e4ee8ea9e878050ddfc6ac4ab44 # main
+    uses: redjax/pipelinetemplates/.github/workflows/renovate.yml@85bd4bd241ceb944c5f58c4b460bb2f7660021ee # main
     with:
       mode: ${{ github.event_name == 'schedule' && 'run' || inputs.mode }}
       log-level: ${{ inputs.log-level || 'info' }}
